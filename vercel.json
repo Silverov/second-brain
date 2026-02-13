@@ -2,9 +2,5 @@
   "framework": "nextjs",
   "buildCommand": "npm run build",
   "devCommand": "npm run dev",
-  "installCommand": "npm install",
-  "env": {
-    "NOTION_API_KEY": "@notion-api-key",
-    "NOTION_DATABASE_ID": "3050571b-d430-8164-9ac3-fc59e6ecbba6"
-  }
+  "installCommand": "npm install"
 }
